@@ -1,19 +1,13 @@
 ALEEM PERVAIZ PERSONAL WEBSITE
 
-This version restores the previous premium layout and visual style, with a text-only hero. It contains no photographs or image files.
+The premium layout is retained. No photographs or image files are included.
 
-FILES
-index.html  Website content.
+Files:
+index.html  Website content, contact email and LinkedIn profile.
 style.css   Website design and responsive layout.
-README.txt  Setup instructions.
+README.txt  These instructions.
 
-BEFORE PUBLISHING
-Open index.html and replace YOUR_EMAIL@example.com with your contact email address.
+Contact email: aleempervaiz@gmail.com
+LinkedIn: https://www.linkedin.com/in/aleempervaiz/
 
-UPLOAD TO GITHUB
-1. Open the aleempervaiz.github.io repository.
-2. Upload or replace index.html and style.css in the repository root.
-3. Commit the changes to the main branch.
-4. GitHub Pages will publish the updated website.
-
-This version has no photo, CV download, LinkedIn link or employment history section.
+To update GitHub Pages, replace index.html and style.css in the repository root and commit the changes.
