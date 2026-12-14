@@ -1,21 +1,19 @@
 ALEEM PERVAIZ PERSONAL WEBSITE
 
-This website is text only. It contains no pictures or image assets.
+This version restores the previous premium layout and visual style, with a text-only hero. It contains no photographs or image files.
 
 FILES
-index.html  Website content and personal story.
-style.css   Simple responsive design.
-README.txt  These setup instructions.
+index.html  Website content.
+style.css   Website design and responsive layout.
+README.txt  Setup instructions.
 
 BEFORE PUBLISHING
 Open index.html and replace YOUR_EMAIL@example.com with your contact email address.
 
-PUBLISH WITH GITHUB PAGES
-1. Create a new public repository named aleempervaiz.github.io.
-2. Upload index.html and style.css directly into the repository root.
-3. Open repository Settings, then Pages.
-4. Under Build and deployment, select Deploy from a branch.
-5. Choose the main branch and the root folder, then save.
-6. Wait for GitHub Pages to publish the site.
+UPLOAD TO GITHUB
+1. Open the aleempervaiz.github.io repository.
+2. Upload or replace index.html and style.css in the repository root.
+3. Commit the changes to the main branch.
+4. GitHub Pages will publish the updated website.
 
-There are no pictures, CV downloads, LinkedIn links, or employment history sections.
+This version has no photo, CV download, LinkedIn link or employment history section.
